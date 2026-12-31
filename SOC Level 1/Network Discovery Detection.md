@@ -46,3 +46,5 @@ As you might have noticed, both attackers and defenders perform discovery action
     Allowlist known internal and benign external scanners, ensuring no alerts are triggered on those sources.
     Integrate Threat Intelligence with detection use cases and flag scanning activity only from known malicious or suspicious sources.
     Since the previous point has a chance of missing some malicious scanning activity, some teams use the Threat Intelligence to raise the severity of the alerts instead of only triggering alerts on them. In addition, they add some generic use cases to alert on scanning behavior, which we will learn about in the next tasks.
+### Question: What do attackers scan, other than, IP addresses, ports, and OS version, in order to identify vulnerabilities in a network?
+    Services
