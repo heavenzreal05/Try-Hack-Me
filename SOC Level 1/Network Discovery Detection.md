@@ -19,3 +19,9 @@
 <img width="1920" height="488" alt="Screenshot From 2027-01-01 03-18-53 (Edited)" src="https://github.com/user-attachments/assets/8a7ed065-d3bc-46d5-af18-5a3e6696437e" />
 
 # TASK 4: HORIZONTAL AND VERTICAL SCANNING
+### Question 1: One of the log files contains evidence of a horizontal scan. Which IP range was scanned? Format X.X.X.X/X
+    203.0.113.0/24
+<img width="850" height="549" alt="Screenshot From 2027-01-01 10-54-07 (Edited)" src="https://github.com/user-attachments/assets/24037a8b-b0d0-4e6e-9f86-de269fdcad28" />
+
+### Question 2: In the same log file, there is one IP address on which a vertical scan is performed. Which IP address is this?
+    192.168.230.145
