@@ -25,3 +25,9 @@
 
 ### Question 2: In the same log file, there is one IP address on which a vertical scan is performed. Which IP address is this?
     192.168.230.145
+<img width="1796" height="199" alt="Screenshot From 2027-01-01 10-59-26 (Edited)" src="https://github.com/user-attachments/assets/79584537-cc70-46e6-b9e5-e033ade203e3" />
+
+### Question 3: On one of the IP addresses, only a few ports are scanned which host common services. Which are the ports that are scanned on this IP address? Format: port1, port2, port3 in ascending order.
+    80, 445, 3389
+<img width="1834" height="176" alt="Screenshot From 2027-01-01 11-01-11 (Edited)" src="https://github.com/user-attachments/assets/e00adc5a-e57e-4c01-8cd1-b8df8b60352c" />
+
