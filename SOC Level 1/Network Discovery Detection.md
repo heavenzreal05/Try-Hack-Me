@@ -16,6 +16,6 @@
 
 ### Question 3: What is the external IP address that is performing external scanning activity?
     203.0.113.25
-<img width="1920" height="1048" alt="Screenshot From 2027-01-01 03-18-53" src="https://github.com/user-attachments/assets/cde39cdf-8bfe-475a-b149-e02fd3a9d9a7" />
+<img width="1920" height="488" alt="Screenshot From 2027-01-01 03-18-53 (Edited)" src="https://github.com/user-attachments/assets/8a7ed065-d3bc-46d5-af18-5a3e6696437e" />
 
 # TASK 4: HORIZONTAL AND VERTICAL SCANNING
