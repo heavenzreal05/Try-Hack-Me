@@ -31,3 +31,11 @@
     80, 445, 3389
 <img width="1834" height="176" alt="Screenshot From 2027-01-01 11-01-11 (Edited)" src="https://github.com/user-attachments/assets/e00adc5a-e57e-4c01-8cd1-b8df8b60352c" />
 
+# TASK 5: THE MECHANICS OF SCANNING
+### Question 1: Which source IP performs a ping sweep attack across a whole subnet?
+    192.168.230.127
+<img width="1436" height="170" alt="Screenshot From 2027-01-01 11-15-35" src="https://github.com/user-attachments/assets/9753eba5-f050-4f1f-a870-6a007067de8f" />
+
+### Question 2: The zeek.conn.conn_state value shows the connection state. Using the information provided by this value, identify the type of scan being performed by 203.0.113.25 against 192.168.230.145
+    tcp syn scan
+'''192.168.230.145 did nor respond to all the syn packet from 203.0.113.25'''
