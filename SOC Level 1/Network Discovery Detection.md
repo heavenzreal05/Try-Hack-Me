@@ -38,4 +38,10 @@
 
 ### Question 2: The zeek.conn.conn_state value shows the connection state. Using the information provided by this value, identify the type of scan being performed by 203.0.113.25 against 192.168.230.145
     tcp syn scan
-```192.168.230.145 did nor respond to all the syn packet from 203.0.113.25```
+```192.168.230.145 did not respond to all the syn packet from 203.0.113.25```
+
+### Question 3: Is there any UDP scanning attempt in the logs? Y/N
+    N
+<img width="1480" height="168" alt="Screenshot From 2027-01-01 11-32-06" src="https://github.com/user-attachments/assets/b0a66338-d6ea-472b-b4d9-d0d5319a854b" />
+
+# TASK 6: CONCLUSION
