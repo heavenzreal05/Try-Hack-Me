@@ -21,3 +21,4 @@
 ### Question 3: Which local IP sent the maximum number of suspicious requests?
       192.168.1.103
 ```Open Splunk and upload the dns_exfil.log file (Settings>Add Data>Upload) and use the query``` <b>source="dns_exfil.log" host="tryhackme" sourcetype="dnslogs" | where len(query)>30 | stats count by src_ip</b>
+<img width="1920" height="195" alt="Screenshot From 2027-01-02 19-08-55" src="https://github.com/user-attachments/assets/b9e5ae26-b7fc-4dcb-8d7d-95fdf0d2a604" />
