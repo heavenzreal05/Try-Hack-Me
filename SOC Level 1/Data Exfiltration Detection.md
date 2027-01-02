@@ -17,3 +17,7 @@
       315
 ```using the same filter as question 1 just check at the number of displayed packets```
 <img width="297" height="167" alt="Screenshot From 2027-01-02 19-20-15" src="https://github.com/user-attachments/assets/2a4e0115-5a85-4037-8655-31ed95fa978a" />
+
+### Question 3: Which local IP sent the maximum number of suspicious requests?
+      192.168.1.103
+```Open Splunk and upload the dns_exfil.log file (Settings>Add Data>Upload) and use the query``` <b>source="dns_exfil.log" host="tryhackme" sourcetype="dnslogs" | where len(query)>30 | stats count by src_ip</b>
